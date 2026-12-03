@@ -40,7 +40,9 @@
         <ul class="nav-list">
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#timba">Timba</a></li>
+          <li><a href="#como-se-juega">Cómo se juega</a></li>
           <li><a href="#trailer">Tráiler</a></li>
+          <li><a href="#galeria">Galería</a></li>
           <li><a href="#equipo">Nuestro Equipo</a></li>
           <li><a class="nav-cta" href="#contacto">Contacto</a></li>
         </ul>
@@ -63,53 +65,6 @@
             significativas que nacen de nuestras raíces, la memoria compartida y el
             vínculo entre las personas.
           </p>
-        </div>
-
-        <!-- Elemento visual minimalista inspirado en la baraja española -->
-        <div class="hero-visual" aria-hidden="true">
-          <div class="card-stack">
-            <div class="motif-card motif-card--back">
-              <img src="assets/carta%20dorso.png" alt="" class="motif-back-img" loading="eager" />
-            </div>
-            <div class="motif-card motif-card--front">
-              <div class="suit-grid">
-                <!-- Oro -->
-                <span class="suit-badge">
-                  <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
-                    <circle cx="20" cy="20" r="13" stroke="#CDAE53" stroke-width="2.5" fill="#EACB6A" />
-                    <circle cx="20" cy="20" r="5.5" fill="#34291A" />
-                  </svg>
-                </span>
-                <!-- Copa -->
-                <span class="suit-badge">
-                  <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
-                    <path d="M12 10H28L25 22C24 25 22 26 20 26C18 26 16 25 15 22L12 10Z" fill="#CDAE53" />
-                    <path d="M20 26V32M14 32H26" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <!-- Espada -->
-                <span class="suit-badge">
-                  <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
-                    <path d="M20 7L24 23H16L20 7Z" fill="#3D7596" />
-                    <path d="M13 24H27M20 24V33" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <!-- Basto / Palo -->
-                <span class="suit-badge">
-                  <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
-                    <path d="M22 9C25 9 26 12 24 17L19 31C18 33 15 32 15 29L20 12C20.5 10 21 9 22 9Z" fill="#34291A" />
-                    <circle cx="17" cy="19" r="2.2" fill="#EACB6A" />
-                    <circle cx="23" cy="23" r="2.2" fill="#EACB6A" />
-                  </svg>
-                </span>
-              </div>
-              <div class="motif-divider"></div>
-              <div class="motif-lines">
-                <span></span>
-                <span></span>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -134,9 +89,9 @@
 
           <div class="timba-overview">
             <p class="timba-description">
-              Un juego de cartas narrativo argentino donde un abuelo se reconecta con
-              su nieto contándole la historia de su vida a través de su juego de
-              cartas de la infancia.
+              Timba es un juego de cartas narrativo argentino donde un abuelo se reconecta con su nieto contándole la
+              historia de su vida a través de su juego de cartas de la infancia. Cada partida representa una memoria que
+              el protagonista intenta reconstruir de la manera en que lo sintió.
             </p>
 
             <!-- Ficha Técnica en HTML seleccionable -->
@@ -163,53 +118,92 @@
                   <dt>Duración estimada</dt>
                   <dd>3 a 4 horas</dd>
                 </div>
+                <div class="spec-item">
+                  <dt>Contenido</dt>
+                  <dd>20 memorias jugables y más de 15 rivales</dd>
+                </div>
               </dl>
             </div>
           </div>
         </div>
 
-        <!-- Mecánicas Clave -->
-        <div class="mechanics-grid">
-          <div class="mechanics-copy">
-            <h3 class="subsection-title">Mecánicas Clave</h3>
-            <p class="mechanics-intro">
-              Cada mano en <strong>Timba</strong> está pensada como un puente entre el
-              juego tradicional de sobremesa y el relato íntimo familiar.
-            </p>
-
-            <ul class="mechanics-list">
-              <li class="mechanic-card">
-                <h4>Baraja española tradicional</h4>
-                <p>
-                  Basado en el mazo clásico de oros, copas, espadas y bastos que
-                  acompaña las tardes en familia en Argentina, con reglas claras y
-                  cercanas.
-                </p>
-              </li>
-              <li class="mechanic-card">
-                <h4>Sin deck-building</h4>
-                <p>
-                  Una experiencia narrativa directa y artesanal, sin armado de mazos
-                  ni sistemas complejos que alejen al jugador de la conversación.
-                </p>
-              </li>
-              <li class="mechanic-card">
-                <h4>Cada partida representa una memoria</h4>
-                <p>
-                  Cada enfrentamiento de cartas evoca un capítulo distinto de la vida
-                  del abuelo, donde las decisiones narrativas afectan la historia y el
-                  vínculo con su nieto.
-                </p>
-              </li>
-            </ul>
+        <!-- Cómo se juega (dividido en dos columnas) -->
+        <div class="how-to-play-section" id="como-se-juega">
+          <div class="how-to-play-header">
+            <h3 class="subsection-title">Cómo se juega</h3>
           </div>
 
+          <div class="how-to-play-grid">
+            <article class="how-to-play-card">
+              <div class="how-to-play-copy">
+                <h4>Escenas Narrativas</h4>
+                <p>
+                  Conversaciones íntimas con tu nieto en las que decides cómo recordar tu
+                  pasado y qué versión de tu vida eliges contarle.
+                </p>
+              </div>
+              <figure class="how-to-play-media">
+                <img src="assets/escena%20nieto.gif"
+                  alt="Gameplay de escenas narrativas conversando con tu nieto en Timba" loading="lazy" />
+              </figure>
+            </article>
+
+            <article class="how-to-play-card">
+              <div class="how-to-play-copy">
+                <h4>Memorias (Juego de Cartas)</h4>
+                <p>
+                  Partidas con la baraja española tradicional para revivir esos momentos,
+                  donde la estrategia cambia en cada mano aunque el mazo sea siempre el
+                  mismo.
+                </p>
+              </div>
+              <figure class="how-to-play-media">
+                <img src="assets/card%20game.gif" alt="Gameplay de una partida de cartas españolas en Timba"
+                  loading="lazy" />
+              </figure>
+            </article>
+          </div>
+        </div>
+
+        <!-- Mecánicas Clave -->
+        <div class="mechanics-grid">
+          <div class="mechanics-header">
+            <h3 class="subsection-title">Mecánicas Clave</h3>
+            <p class="mechanics-intro">
+              Cada mano en <strong>Timba</strong> está pensada como un puente entre el juego tradicional de sobremesa y
+              el relato íntimo familiar.
+            </p>
+          </div>
+
+          <ul class="mechanics-list">
+            <li class="mechanic-card">
+              <h4>Baraja española tradicional</h4>
+              <p>
+                Sin construcción de mazos (deck-building). Una experiencia directa y
+                artesanal con oros, copas, espadas y bastos.
+              </p>
+            </li>
+            <li class="mechanic-card">
+              <h4>Estrategia dinámica</h4>
+              <p>
+                La baraja es la misma, pero las combinaciones, el orden y las decisiones tácticas varían en cada
+                partida.
+              </p>
+            </li>
+            <li class="mechanic-card">
+              <h4>Decisiones con peso</h4>
+              <p>
+                Cada enfrentamiento evoca un capítulo de la vida del abuelo, afectando directamente la historia y el
+                vínculo con su nieto.
+              </p>
+            </li>
+          </ul>
+
           <div class="mechanics-deck-fan" aria-hidden="true">
-            <img src="assets/carta%20dorso.png" alt="" class="deck-card deck-card--1" loading="lazy" />
-            <img src="assets/1oros.png" alt="" class="deck-card deck-card--2" loading="lazy" />
-            <img src="assets/1copas.png" alt="" class="deck-card deck-card--3" loading="lazy" />
-            <img src="assets/1espadas.png" alt="" class="deck-card deck-card--4" loading="lazy" />
-            <img src="assets/1palos.png" alt="" class="deck-card deck-card--5" loading="lazy" />
+            <img src="assets/1oros.png" alt="" class="deck-card deck-card--1" loading="lazy" />
+            <img src="assets/1copas.png" alt="" class="deck-card deck-card--2" loading="lazy" />
+            <img src="assets/1espadas.png" alt="" class="deck-card deck-card--3" loading="lazy" />
+            <img src="assets/1palos.png" alt="" class="deck-card deck-card--4" loading="lazy" />
           </div>
         </div>
       </div>
@@ -228,8 +222,7 @@
 
         <div class="trailer-wrapper" id="trailer-player" data-youtube-id="7mYWHTkWI44">
           <div class="trailer-placeholder">
-            <img class="trailer-poster" src="assets/Fondo%2000%203%C2%B0%20Men%C3%BA.png"
-              alt="Vista previa del tráiler de Timba" loading="lazy" />
+            <img class="trailer-poster" src="assets/mesa.png" alt="Vista previa del tráiler de Timba" loading="lazy" />
             <div class="trailer-overlay">
               <button class="play-button" type="button" id="trailer-play-btn" aria-label="Reproducir tráiler de Timba">
                 <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
@@ -240,6 +233,94 @@
                 Tráiler oficial · Contenedor listo para video de YouTube
               </p>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3b. Sección 'Galería de Timba' -->
+    <section class="section section-gallery" id="galeria">
+      <div class="container gallery-container">
+        <div class="section-header section-header--center">
+          <p class="eyebrow">Capturas del juego</p>
+          <h2 class="section-title">Galería de Timba</h2>
+          <p class="section-subtitle">
+            Un recorrido visual por la mesa de juego y los escenarios donde cobran vida
+            las memorias.
+          </p>
+        </div>
+
+        <div class="gallery-carousel" id="timba-gallery" role="region" aria-roledescription="carrusel"
+          aria-label="Galería de Timba" tabindex="0">
+          <div class="gallery-viewport">
+            <div class="gallery-track" id="gallery-track">
+              <figure class="gallery-slide" data-caption="Partida de cartas">
+                <img src="assets/mesa.png" alt="Tablero de Timba con cartas españolas desplegadas sobre la mesa"
+                  loading="lazy" />
+              </figure>
+              <figure class="gallery-slide" data-caption="Nuestra primera partida con nuestro padre">
+                <img src="assets/hospital.png" alt="Escena narrativa de Timba ambientada en el patio del hospital"
+                  loading="lazy" />
+              </figure>
+              <figure class="gallery-slide" data-caption="Nuestro amigo de la infancia">
+                <img src="assets/plaza.jpg" alt="Escena narrativa de Timba ambientada en una plaza argentina"
+                  loading="lazy" />
+              </figure>
+              <figure class="gallery-slide" data-caption="Encuentro bajo la pérgola">
+                <img src="assets/pergola.jpg" alt="Escena narrativa de Timba ambientada bajo una pérgola"
+                  loading="lazy" />
+              </figure>
+              <figure class="gallery-slide" data-caption="Memorias de la escuela">
+                <img src="assets/escuela.jpg" alt="Escena narrativa de Timba ambientada en un aula escolar"
+                  loading="lazy" />
+              </figure>
+            </div>
+
+            <button class="gallery-arrow gallery-arrow--prev" type="button" id="gallery-prev"
+              aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+
+            <button class="gallery-arrow gallery-arrow--next" type="button" id="gallery-next"
+              aria-label="Imagen siguiente">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="gallery-meta">
+            <p class="gallery-caption" id="gallery-caption" aria-live="polite">
+              Partida de cartas
+            </p>
+            <span class="gallery-counter" id="gallery-counter">1 / 5</span>
+          </div>
+
+          <div class="gallery-thumbs" id="gallery-thumbs" role="tablist" aria-label="Seleccionar imagen de la galería">
+            <button class="gallery-thumb is-active" type="button" data-index="0" aria-label="Ver imagen 1: Mesa"
+              aria-selected="true">
+              <img src="assets/mesa.png" alt="" loading="lazy" />
+            </button>
+            <button class="gallery-thumb" type="button" data-index="1" aria-label="Ver imagen 2: Hospital"
+              aria-selected="false">
+              <img src="assets/hospital.png" alt="" loading="lazy" />
+            </button>
+            <button class="gallery-thumb" type="button" data-index="2" aria-label="Ver imagen 3: Plaza"
+              aria-selected="false">
+              <img src="assets/plaza.jpg" alt="" loading="lazy" />
+            </button>
+            <button class="gallery-thumb" type="button" data-index="3" aria-label="Ver imagen 4: Pérgola"
+              aria-selected="false">
+              <img src="assets/pergola.jpg" alt="" loading="lazy" />
+            </button>
+            <button class="gallery-thumb" type="button" data-index="4" aria-label="Ver imagen 5: Escuela"
+              aria-selected="false">
+              <img src="assets/escuela.jpg" alt="" loading="lazy" />
+            </button>
           </div>
         </div>
       </div>

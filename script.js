@@ -2,6 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
   initFallingCards();
   initTrailerPlayer();
+  initGalleryCarousel();
   initCopyEmail();
   initBackToTop();
   initScrollReveal();
@@ -150,6 +151,88 @@ function initTrailerPlayer() {
   });
 }
 
+function initGalleryCarousel() {
+  const carousel = document.getElementById("timba-gallery");
+  const track = document.getElementById("gallery-track");
+  const prevBtn = document.getElementById("gallery-prev");
+  const nextBtn = document.getElementById("gallery-next");
+  const captionEl = document.getElementById("gallery-caption");
+  const counterEl = document.getElementById("gallery-counter");
+  const thumbs = Array.from(document.querySelectorAll("#gallery-thumbs .gallery-thumb"));
+
+  if (!carousel || !track || !prevBtn || !nextBtn) return;
+
+  const slides = Array.from(track.querySelectorAll(".gallery-slide"));
+  const total = slides.length;
+  if (!total) return;
+
+  let currentIndex = 0;
+
+  const goToSlide = (index) => {
+    currentIndex = (index + total) % total;
+    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+    const activeSlide = slides[currentIndex];
+    if (captionEl && activeSlide) {
+      captionEl.textContent = activeSlide.dataset.caption || "";
+    }
+    if (counterEl) {
+      counterEl.textContent = `${currentIndex + 1} / ${total}`;
+    }
+
+    thumbs.forEach((thumb, idx) => {
+      const isActive = idx === currentIndex;
+      thumb.classList.toggle("is-active", isActive);
+      thumb.setAttribute("aria-selected", String(isActive));
+    });
+  };
+
+  prevBtn.addEventListener("click", () => goToSlide(currentIndex - 1));
+  nextBtn.addEventListener("click", () => goToSlide(currentIndex + 1));
+
+  thumbs.forEach((thumb) => {
+    thumb.addEventListener("click", () => {
+      const targetIndex = Number(thumb.dataset.index);
+      if (!Number.isNaN(targetIndex)) {
+        goToSlide(targetIndex);
+      }
+    });
+  });
+
+  carousel.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      goToSlide(currentIndex - 1);
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      goToSlide(currentIndex + 1);
+    }
+  });
+
+  // Soporte táctil (swipe) para dispositivos móviles
+  let touchStartX = 0;
+  track.addEventListener(
+    "touchstart",
+    (event) => {
+      touchStartX = event.changedTouches[0].clientX;
+    },
+    { passive: true }
+  );
+
+  track.addEventListener(
+    "touchend",
+    (event) => {
+      const deltaX = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(deltaX) > 40) {
+        goToSlide(deltaX > 0 ? currentIndex - 1 : currentIndex + 1);
+      }
+    },
+    { passive: true }
+  );
+
+  goToSlide(0);
+}
+
 function initCopyEmail() {
   const copyBtn = document.getElementById("copy-email-btn");
   const feedback = document.getElementById("copy-feedback");
@@ -185,7 +268,7 @@ function initBackToTop() {
 
 function initScrollReveal() {
   const targets = document.querySelectorAll(
-    ".timba-showcase, .mechanics-grid, .trailer-wrapper, .team-card"
+    ".timba-showcase, .how-to-play-card, .mechanics-grid, .trailer-wrapper, .gallery-carousel, .team-card"
   );
   if (!targets.length || !("IntersectionObserver" in window)) return;
 
